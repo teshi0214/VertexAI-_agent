@@ -1,0 +1,3 @@
+AGENT_RESOURCE_NAME=projects/394998728779/locations/us-central1/reasoningEngines/5172943823453552640
+PROJECT_ID=geminni-dev
+REGION=us-central1

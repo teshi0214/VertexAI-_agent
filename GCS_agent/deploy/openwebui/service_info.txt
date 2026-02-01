@@ -1,0 +1,3 @@
+OPENWEBUI_URL=https://open-webui-pyqjvhsg4q-uc.a.run.app
+PROJECT_ID=geminni-dev
+REGION=us-central1
